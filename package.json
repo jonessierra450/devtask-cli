@@ -1,0 +1,17 @@
+{
+  "name": "devtask-cli",
+  "version": "1.0.0",
+  "description": "A fast, zero-dependency command-line task manager for developers.",
+  "main": "index.js",
+  "bin": {
+    "devtask": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": ["cli", "task-manager", "productivity", "nodejs", "todo"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
